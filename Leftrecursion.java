@@ -1,3 +1,4 @@
+package Work;
 import java.util.*;
 public class Leftrecursion {
     public static void main(String args[]){

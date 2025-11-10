@@ -1,3 +1,4 @@
+package Work;
 import java.util.*;
 public class IdentifierCheck {
     public static void main(String[] args){
